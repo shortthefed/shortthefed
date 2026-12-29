@@ -1,9 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="" />
-</p>
-
-<p align="center">
-  <img src="assets/python.svg" width="220" alt="" />
+  <img src="assets/banner.svg" width="100%" alt="" />
 </p>
 
 <p align="center">

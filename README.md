@@ -7,5 +7,5 @@
 </p>
 
 <p align="center">
-  <img src="assets/rainbow-divider.svg" width="100%" alt="" />
+  <img src="assets/starfield.svg" width="100%" alt="" />
 </p>

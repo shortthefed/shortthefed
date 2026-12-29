@@ -3,5 +3,5 @@
 </p>
 
 <p align="center">
-  <img src="assets/starfield.svg" width="100%" alt="" />
+  <img src="assets/tags-2.svg" width="100%" alt="" />
 </p>

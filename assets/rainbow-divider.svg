@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="130" viewBox="0 0 1200 130">
+<defs><linearGradient id="goldD" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff0bf"/><stop offset=".5" stop-color="#d5a85b"/><stop offset="1" stop-color="#fff5d5"/></linearGradient></defs>
+<path d="M 90 79 C 300 10 620 12 1118 38" fill="none" stroke="#f0a7cb" stroke-width="7" stroke-linecap="round" opacity=".7"/><path d="M 90 86 C 330 27 650 32 1125 57" fill="none" stroke="#c7dfa9" stroke-width="7" stroke-linecap="round" opacity=".7"/><path d="M 90 93 C 350 47 690 52 1112 76" fill="none" stroke="#9ed8e9" stroke-width="7" stroke-linecap="round" opacity=".7"/><path d="M 90 100 C 360 67 720 71 1090 96" fill="none" stroke="#c8b4df" stroke-width="7" stroke-linecap="round" opacity=".7"/>
+<g>
+  <polygon points="62.00,45.00 69.64,65.48 91.48,66.42 74.36,80.02 80.22,101.08 62.00,89.00 43.78,101.08 49.64,80.02 32.52,66.42 54.36,65.48" fill="url(#goldD)" stroke="#d7b579" stroke-width="1"/>
+  <animateTransform attributeName="transform" type="rotate" values="-2 62 76;2 62 76;-2 62 76" dur="8s" repeatCount="indefinite"/>
+  <path d="M 62 68 Q 63.5 74.5 70 76 Q 63.5 77.5 62 84 Q 60.5 77.5 54 76 Q 60.5 74.5 62 68Z" fill="#fffef9" opacity="0.9"/>
+</g>
+<circle r="2.8" fill="#ffffff"><animateMotion dur="10s" repeatCount="indefinite" path="M 94 77 C 370 15 690 24 1090 40"/></circle>
+<circle r="2.1" fill="#ffffff"><animateMotion dur="12s" begin="-5s" repeatCount="indefinite" path="M 94 95 C 390 51 740 60 1090 82"/></circle>
+<path d="M 260 53 Q 261.5 55.5 264 57 Q 261.5 58.5 260 61 Q 258.5 58.5 256 57 Q 258.5 55.5 260 53Z" fill="#ffffff" opacity="0.78"/><path d="M 800 24 Q 801.5 26.5 804 28 Q 801.5 29.5 800 32 Q 798.5 29.5 796 28 Q 798.5 26.5 800 24Z" fill="#ffffff" opacity="0.8"/><path d="M 1040 100 Q 1041.5 102.5 1044 104 Q 1041.5 105.5 1040 108 Q 1038.5 105.5 1036 104 Q 1038.5 102.5 1040 100Z" fill="#ffffff" opacity="0.7"/>
+</svg>
